@@ -1,0 +1,14 @@
+# Build artifacts
+C++/*/build/
+C++/*/*.o
+C++/*/*.out
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.venv/
+uv.lock
