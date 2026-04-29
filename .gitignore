@@ -2,6 +2,7 @@
 C++/*/build/
 C++/*/*.o
 C++/*/*.out
+C++/*/solution
 __pycache__/
 *.pyc
 
